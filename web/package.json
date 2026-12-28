@@ -16,7 +16,7 @@
     "check:independence": "node scripts/check-independence.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/bricolage-grotesque": "^6.0.0",
     "@fontsource/atkinson-hyperlegible": "^5.3.1",
     "astro": "^7.5.3"
   },
